@@ -1,0 +1,11 @@
+import { createApp } from "vue";
+import App from "./App.vue";
+import "./style.css";
+import router from "./router";
+import { createPinia } from "pinia";
+import "@fontsource/inter";
+
+createApp(App)
+  .use(router)
+  .use(createPinia())
+  .mount("#app");
